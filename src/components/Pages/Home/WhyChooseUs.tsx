@@ -35,7 +35,7 @@ const staggerParent = {
 //Main Component
 const WhyChooseUs = () => {
   const reasons = [
-    { id: 1, icon: FaFortAwesome, text: '8+ Years Of Experience' },
+    { id: 1, icon: FaFortAwesome, text: '10+ Years Of Experience' },
     { id: 2, icon: FaMedal, text: 'Quality of Work' },
     { id: 3, icon: FaHourglassHalf, text: 'Time Efficient' },
     { id: 4, icon: FaHandHoldingUsd, text: 'Affordable Cost' },

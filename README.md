@@ -130,7 +130,7 @@ Open an issue for discussions, questions, or improvements.
 By default, contact form messages are sent to:
 
 ```
-admin@ntechglobalsolution.com
+admin@ntechsolutions.org
 ```
 
 Have ideas? Collaboration? Open an issue — we’d love to hear from you!
