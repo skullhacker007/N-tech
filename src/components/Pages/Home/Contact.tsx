@@ -31,14 +31,14 @@ const Contact = () => {
     {
       icon: FaEnvelope,
       label: 'Email',
-      value: 'admin@ntechsolutions.org',
-      href: 'mailto:admin@ntechsolutions.org',
+      value: 'admin@ntechglobalsolution.com',
+      href: 'mailto:admin@ntechglobalsolution.com',
     },
     {
       icon: FaGlobe,
       label: 'Website',
-      value: 'www.ntechsolutions.org',
-      href: 'https://ntechsolutions.org',
+      value: 'www.ntechglobalsolution.com',
+      href: 'https://ntechglobalsolution.com',
     },
     {
       icon: FaMapMarkedAlt,
