@@ -98,10 +98,10 @@ export default function PrivacyPolicy() {
         <p className="text-sm md:text-base">
           If you have any questions about this policy, please contact us at:{' '}
           <a
-            href="mailto:admin@ntechsolutions.org"
+            href="mailto:admin@ntechglobalsolution.com"
             className="text-blue-600 hover:underline"
           >
-            admin@ntechsolutions.org
+            admin@ntechglobalsolution.com
           </a>
         </p>
       </section>
